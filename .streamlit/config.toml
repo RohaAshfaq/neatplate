@@ -1,0 +1,28 @@
+# NeatPlate look: fresh greens on a warm off-white, rounded cards, pill buttons. Light and dark both covered.
+[theme]
+baseRadius = "large"
+buttonRadius = "full"
+font = "sans-serif"
+
+[theme.light]
+primaryColor = "#2F7D4F"
+backgroundColor = "#FBFAF6"
+secondaryBackgroundColor = "#F1EFE7"
+textColor = "#1E2A22"
+borderColor = "#E4E1D6"
+
+[theme.light.sidebar]
+backgroundColor = "#F3F1EA"
+
+[theme.dark]
+primaryColor = "#5CC28A"
+backgroundColor = "#131713"
+secondaryBackgroundColor = "#1D221D"
+textColor = "#ECEFEA"
+borderColor = "#2C332C"
+
+[theme.dark.sidebar]
+backgroundColor = "#181D18"
+
+[client]
+toolbarMode = "minimal"  # hide the developer "Deploy" button from users

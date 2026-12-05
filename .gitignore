@@ -1,0 +1,10 @@
+.streamlit/secrets.toml
+neat_state.json
+neat_data/
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+neat_state.json

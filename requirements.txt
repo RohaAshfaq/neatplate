@@ -1,0 +1,4 @@
+streamlit>=1.46,<2
+requests>=2.31,<3
+pillow>=10,<13
+pillow-heif>=0.16  # optional: lets the scanner read iPhone HEIC photos
